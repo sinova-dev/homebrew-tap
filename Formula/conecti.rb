@@ -1,25 +1,25 @@
 class Conecti < Formula
   desc "The Conecti command line: send a message, list what you can reach, from a terminal or a pipeline."
   homepage "https://github.com/sinova-dev/conecti-cli"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.0/conecti-aarch64-apple-darwin.tar.xz"
-      sha256 "18f6e59ef263eb1ebe4a0365ddf01f97853e15e491ca90b2f49c81522f2630ae"
+      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.1/conecti-aarch64-apple-darwin.tar.xz"
+      sha256 "85c1254969fbea2603817f12cf81e9b7bedc10696c51f6ddc3497c09fba02e5e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.0/conecti-x86_64-apple-darwin.tar.xz"
-      sha256 "263a96450a0e07390039fa2e9fcc8fecd344796978dea47a81575bb58243d82a"
+      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.1/conecti-x86_64-apple-darwin.tar.xz"
+      sha256 "07fb4efb813bbf058b816d74d3c155ef5d1625f2dc495c7558f7a67e76cc7c1e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.0/conecti-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "564735ef639ec5db1b2b8dad0e7f10bf69a796c39d8036c00bb58f845a014f76"
+      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.1/conecti-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8b8da617b13a8d8ef1666fe5033486d19ce048581fa36ab894a2e3e330009b4d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.0/conecti-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "384e1fa750c55b1d66ec85a5b93948f62ff18d77386a8b8cd65bcc190b2c83b3"
+      url "https://github.com/sinova-dev/conecti-cli/releases/download/v0.1.1/conecti-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0ce72abc0da0eb9115a033d7d88838edba7c372375afeb492f41b1d3f62e9e7e"
     end
   end
   license "Apache-2.0"
